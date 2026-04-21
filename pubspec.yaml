@@ -1,0 +1,30 @@
+name: snapbug_flutter
+description: "Snapbug SDK for Flutter — debug inspection tool for mobile apps. Inspect network requests, analytics events, crashes and more in the Snapbug Desktop app."
+version: 1.4.0
+homepage: https://github.com/nicemak/Snapbug
+repository: https://github.com/nicemak/Snapbug/tree/main/SnapbugFlutter
+issue_tracker: https://github.com/nicemak/Snapbug/issues
+publish_to: 'https://pub.dev'
+
+environment:
+  sdk: ^3.5.4
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  dio: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: io.snapbug.sdk.snapbug_flutter
+        pluginClass: SnapbugFlutterPlugin
+      ios:
+        pluginClass: SnapbugFlutterPlugin
